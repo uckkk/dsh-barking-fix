@@ -9,3 +9,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-barking-fix
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-barking-fix
+```
